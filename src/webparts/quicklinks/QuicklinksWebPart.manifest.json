@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "8164a50c-6490-4415-aae0-83494d93ff3f",
+  "alias": "QuicklinksWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "DMS Quicklinks"
+      },
+      "description": {
+        "default": "Quicklinks description"
+      },
+      "officeFabricIconFontName": "Link",
+      "properties": {
+        "description": "DMS Quicklinks",
+        "showWebpartTitle": true,
+        "title": "Quick Links",
+        "headingLevel": "h3",
+        "alignment": "center",
+        "enableBorder": true,
+        "enableBoxshadow": true,
+        "selectedLayout": "rectangle",
+        "dataSource": "list"
+      }
+    }
+  ]
+}

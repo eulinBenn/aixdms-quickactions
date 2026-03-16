@@ -1,0 +1,18 @@
+.qlitem02 svg path {
+  fill: var(--ql02-text-color, "[theme: themePrimary]") !important;
+
+  stroke: var(--ql02-text-color, "[theme: themePrimary]") !important;
+}
+.qlitem02:hover svg path {
+  fill: var(--ql02-text-color, "[theme: white]") !important;
+
+  stroke: var(--ql02-text-color, "[theme: white]") !important;
+}
+.qlitem02:hover svg rect {
+  fill: transparent !important;
+  /* stroke: "[theme: white]" !important; */
+}
+.qlitem02 svg rect {
+  fill: transparent !important;
+  /* stroke: "[theme: white]" !important; */
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "DMS Quicklinks",
+    "id": "c32c044d-69ae-4f17-99ac-fbb680f0691d",
+    "version": "1.0.1.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Eulin Bennet",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "dms-quicklinks description"
+      },
+      "longDescription": {
+        "default": "dms-quicklinks description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "dms-quicklinks Feature",
+        "description": "The feature that activates elements of the dms-quicklinks solution.",
+        "id": "10f46aa4-bb5a-4c4c-b652-4ab28c510d29",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/dms-quicklinks.sppkg"
+  }
+}

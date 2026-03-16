@@ -1,0 +1,133 @@
+@import "~@fluentui/react/dist/sass/References.scss";
+
+.header {
+  font-weight: 700;
+  font-size: 17px;
+  color: #585858;
+  padding-bottom: 15px;
+}
+
+.contentBox__heading {
+
+  //  width: 100%;
+  h1 {
+    font-size: 2.5em;
+    /* Larger font size for main heading */
+    font-weight: bold;
+    /* Bold text */
+  }
+
+  h2 {
+    font-size: 2em;
+    /* Slightly smaller than h1 */
+    font-weight: bold;
+    /* Normal weight */
+  }
+
+  h3 {
+    font-size: 1.75em;
+    /* Smaller than h2 */
+    font-weight: bold;
+    /* Normal weight */
+  }
+
+  h4 {
+    font-size: 1.5em;
+    /* Smaller than h3 */
+    font-weight: bold;
+    /* Normal weight */
+  }
+
+  p {
+    font-size: 22px;
+    font-weight: normal;
+  }
+
+  .WebPartTitle {
+    font-weight: 500;
+    margin: 0 !important;
+    font-family: var(--fontFamilyCustomFont1500, var(--fontFamilyBase));
+    color: var(--ql02-webpart-title-text, "[theme: black]");
+  }
+}
+
+.quickLink {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 16px;
+  font-family: var(--fontFamilyCustomFont100, var(--fontFamilyBase));
+  // justify-content: center;
+
+  .quickLinkItem {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 8px;
+    justify-content: center;
+    background-color: #ffffff;
+    color: var(--ql02-text-color, "[theme: themePrimary]");
+
+    svg {
+      width: 36px;
+      height: 36px;
+
+      path {
+        fill: "[theme: themePrimary]";
+      }
+    }
+
+    img {
+      width: 36px;
+      height: 36px;
+    }
+
+    .mockIcon {
+      font-size: 28px;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 600;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
+}
+
+.quickLinkItem:hover {
+  background-color: var(--ql02-bg-color-hover, "[theme: themePrimary]");
+  color: var(--ql02-text-color, "[theme: white]");
+
+  svg path {
+    fill: #fff;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px;
+}
+
+.adminButton {
+  display: block;
+  margin-left: auto;
+  margin-right: 0px;
+  margin-top: -30px;
+}
+
+@media (max-width: 997px) {
+  .quickLink {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .quickLink {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
